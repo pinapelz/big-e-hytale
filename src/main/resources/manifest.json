@@ -1,0 +1,17 @@
+{
+  "Group": "com.pinapelz",
+  "Name": "Big-E",
+  "Version": "1.0.0",
+  "Description": "Plugin for starting Exaroton servers from in-game",
+  "Authors": [
+    {
+      "Name": "pinapelz",
+      "Email": "yukais@pinapelz.com",
+      "Url": "https://pinapelz.com"
+    }
+  ],
+  "Website": "https://pinapelz.com",
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "Main": "com.pinapelz.ExarotonStarter"
+}
